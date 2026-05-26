@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "GAURAVNETWORK",
+    "username": "GAURAV",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survival23.run.place",
-    "port": 28227,
+    "ip": "free-1.nightcloud.net",
+    "port": 25588,
     "version": "1.21.1",
     "try-creative": false
   },
