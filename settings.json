@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "free-1.nightcloud.net",
-    "port": 25588,
+    "ip": "eu1.freegamehost.xyz",
+    "port": 25346,
     "version": "1.21.1",
     "try-creative": false
   },
