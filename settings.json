@@ -1,13 +1,13 @@
 {
   "name": "Gaurav Network",
   "bot-account": {
-    "username": "CARRY66",
+    "username": "KADDUDON",
     "password": "",
     "type": "offline"
   },
   "server": {
     "ip": "carry66.aternos.me",
-    "port": 34430,
+    "port": 50079,
     "version": "1.21.1",
     "try-creative": false
   },
