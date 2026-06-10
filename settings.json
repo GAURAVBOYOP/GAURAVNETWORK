@@ -11,6 +11,11 @@
     "version": "1.21.1",
     "try-creative": false
   },
+  "auto-disconnect": {
+    "enabled": true,
+    "delay": 240000
+  },
+
   "position": {
     "enabled": true,
     "x": 0,
@@ -27,13 +32,13 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": false,
+      "enabled": true,
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to !",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "Subscribe to carrymangal1 !",
+        "our discord .gg/carrykingdom"
       ]
     },
     "chat-log": true,
