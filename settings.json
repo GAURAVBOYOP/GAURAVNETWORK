@@ -1,13 +1,13 @@
 {
   "name": "Gaurav Network",
   "bot-account": {
-    "username": "GAURAVNETWORK",
+    "username": "CARRY66",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "eu1.freegamehost.xyz",
-    "port": 25346,
+    "ip": "carry66.aternos.me",
+    "port": 34430,
     "version": "1.21.1",
     "try-creative": false
   },
